@@ -1,0 +1,311 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial,sans-serif;
+}
+
+body{
+
+    background:linear-gradient(135deg,#5f2c82,#49a09d);
+
+    min-height:100vh;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    overflow-x:hidden;
+
+}
+
+.container{
+
+    width:90%;
+
+    max-width:700px;
+
+    padding:30px;
+
+    background:rgba(255,255,255,0.15);
+
+    backdrop-filter:blur(10px);
+
+    border-radius:20px;
+
+    box-shadow:0 10px 30px rgba(0,0,0,.3);
+
+    text-align:center;
+
+    z-index:2;
+
+}
+
+h1{
+
+    color:white;
+
+    font-size:45px;
+
+    margin-bottom:10px;
+
+}
+
+.subtitle{
+
+    color:white;
+
+    margin-bottom:30px;
+
+    font-size:18px;
+
+}
+
+.card{
+
+    background:white;
+
+    border-radius:15px;
+
+    padding:20px;
+
+    margin-top:20px;
+
+    transition:.3s;
+
+    box-shadow:0 5px 15px rgba(0,0,0,.2);
+
+}
+
+.card:hover{
+
+    transform:translateY(-8px) scale(1.02);
+
+}
+
+.card h2{
+
+    margin-bottom:10px;
+
+}
+
+.card p{
+
+    color:gray;
+
+    margin-bottom:15px;
+
+}
+
+button{
+
+    padding:12px 25px;
+
+    border:none;
+
+    border-radius:10px;
+
+    background:linear-gradient(90deg,#00c9ff,#92fe9d);
+
+    cursor:pointer;
+
+    font-size:16px;
+
+    transition:.3s;
+
+}
+
+button:hover{
+
+    transform:scale(1.05);
+
+}
+
+button:disabled{
+
+    background:#ccc;
+
+    cursor:not-allowed;
+
+}
+
+.about{
+
+    margin-top:35px;
+
+    color:white;
+
+    font-size:17px;
+
+}
+
+.background-circle{
+
+    position:absolute;
+
+    border-radius:50%;
+
+    opacity:.25;
+
+    animation:gerak 10s infinite alternate;
+
+}
+
+.circle1{
+
+    width:250px;
+
+    height:250px;
+
+    background:#ffffff;
+
+    top:-60px;
+
+    left:-60px;
+
+}
+
+.circle2{
+
+    width:180px;
+
+    height:180px;
+
+    background:#ffffff;
+
+    bottom:30px;
+
+    right:40px;
+
+}
+
+.circle3{
+
+    width:120px;
+
+    height:120px;
+
+    background:#ffffff;
+
+    bottom:200px;
+
+    left:80px;
+
+}
+
+@keyframes gerak{
+
+    from{
+
+        transform:translateY(0);
+
+    }
+
+    to{
+
+        transform:translateY(40px);
+
+    }
+
+}
+
+#loading{
+
+    position:fixed;
+
+    top:0;
+
+    left:0;
+
+    width:100%;
+
+    height:100%;
+
+    background:#111;
+
+    display:none;
+
+    justify-content:center;
+
+    align-items:center;
+
+    flex-direction:column;
+
+    color:white;
+
+    z-index:100;
+
+}
+
+.bar{
+
+    width:250px;
+
+    height:18px;
+
+    background:#444;
+
+    margin-top:20px;
+
+    border-radius:20px;
+
+    overflow:hidden;
+
+}
+
+.fill{
+
+    width:0%;
+
+    height:100%;
+
+    background:lime;
+
+    animation:load 2s linear forwards;
+
+}
+
+@keyframes load{
+
+    from{
+
+        width:0;
+
+    }
+
+    to{
+
+        width:100%;
+
+    }
+
+}
+
+.logo{
+    width: 180px;
+    height: 180px;
+    object-fit: cover;
+    border-radius: 50%;
+    display: block;
+    margin: 0 auto 20px;
+    box-shadow: 0 0 20px rgba(255,255,255,0.4);
+
+    /* Animasi melayang */
+    animation: melayang 3s ease-in-out infinite;
+}
+
+@keyframes melayang{
+    0%   {
+        transform: translateY(0px);
+    }
+
+    50%  {
+        transform: translateY(-10px);
+    }
+
+    100% {
+        transform: translateY(0px);
+    }
+}
